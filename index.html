@@ -142,7 +142,7 @@
   <header class="bg-gradient-to-r from-blue-900 via-blue-800 to-teal-700 text-white pt-5 pb-12 px-4 shadow-md">
     <div class="max-w-md mx-auto text-center">
       <div class="inline-flex items-center gap-1.5 bg-white/15 backdrop-blur-sm px-3 py-1 rounded-full text-[11px] font-medium tracking-wide">
-        <span>สำนักงานขนส่งจังหวัดมหาสารคาม สาขาอำเภอพยัคฆภูมิพิสัย</span>
+        <span>สำนักงานขนส่งจังหวัดเลย สาขาอำเภอด่านซ้าย</span>
       </div>
       <h1 id="headerTitle" class="text-xl font-bold mt-2">ลงทะเบียนรับแจ้งเตือนแผ่นป้ายทะเบียน</h1>
       <p id="headerSubtitle" class="text-xs text-blue-100 mt-0.5">กรอกครบครั้งเดียว ระบบแจ้งเตือนเข้า LINE ทันทีเมื่อป้ายมาถึง</p>
@@ -315,7 +315,7 @@
             <span class="screw-slot"></span>
           </div>
           <div id="previewNumber" class="plate-text text-[32px] font-bold tracking-wider leading-tight">กข 1234</div>
-          <div id="previewProvince" class="plate-text text-base font-semibold mt-0.5">มหาสารคาม</div>
+          <div id="previewProvince" class="plate-text text-base font-semibold mt-0.5">เลย</div>
           <div class="dlt-stamp">ขส</div>
         </div>
       </div>
@@ -375,7 +375,7 @@
       <div>
         <label class="block text-xs font-semibold text-slate-600 mb-2">3. จังหวัดบนแผ่นป้ายทะเบียน <span class="text-red-500">*</span></label>
         <div class="flex flex-wrap gap-1.5 mb-2.5" id="quickProvinceGroup">
-          <button type="button" data-prov="มหาสารคาม" class="chip-active border border-slate-300 bg-white rounded-full px-3 py-1 text-xs font-medium transition">มหาสารคาม</button>
+          <button type="button" data-prov="เลย" class="chip-active border border-slate-300 bg-white rounded-full px-3 py-1 text-xs font-medium transition">เลย</button>
           <button type="button" data-prov="กรุงเทพมหานคร" class="border border-slate-300 bg-white rounded-full px-3 py-1 text-xs font-medium transition">กรุงเทพมหานคร</button>
           <button type="button" data-prov="ร้อยเอ็ด" class="border border-slate-300 bg-white rounded-full px-3 py-1 text-xs font-medium transition">ร้อยเอ็ด</button>
           <button type="button" data-prov="ขอนแก่น" class="border border-slate-300 bg-white rounded-full px-3 py-1 text-xs font-medium transition">ขอนแก่น</button>
@@ -633,7 +633,7 @@
     const state = {
       userId: "",
       plateType: "car",
-      province: "มหาสารคาม",
+      province: "เลย",
       namePrefix: "",
       isPreviewMode: false,
       existingInfo: null
@@ -1079,7 +1079,7 @@
       if (!LIFF_ID || LIFF_ID.includes("ใส่_LIFF_ID")) {
         state.isPreviewMode = true;
         if (initialMode === "confirm") {
-          showConfirmReceiveScreen({ registered: true, plate: "กข 1234 มหาสารคาม", fullName: "นายทดสอบ ระบบ", isReady: true });
+          showConfirmReceiveScreen({ registered: true, plate: "กข 1234 เลย", fullName: "นายทดสอบ ระบบ", isReady: true });
           return;
         }
         document.getElementById("loadingBox").classList.add("hidden");
